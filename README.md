@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">Hi, I am Shishpal Vishnoi 👨‍💻
 
-I am a Senior Software Engineer at Cisco Systems. I am passionate about technologies and love to learn new things.
+I am a Software Engineer at Cisco Systems. I am passionate about technologies and love to learn new things.
 
 <!--
 ## ⚡ Tech Stack
